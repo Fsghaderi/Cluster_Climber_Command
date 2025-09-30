@@ -1,0 +1,9 @@
+C:\Users\Fatima.Ghaderi\SynologyDrive\DEVELOPER\ClustersClimber\obj\Debug\net48\ClustersClimber.csproj.AssemblyReference.cache
+C:\Users\Fatima.Ghaderi\SynologyDrive\DEVELOPER\ClustersClimber\obj\Debug\net48\ClustersClimber.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Fatima.Ghaderi\SynologyDrive\DEVELOPER\ClustersClimber\obj\Debug\net48\ClustersClimber.AssemblyInfoInputs.cache
+C:\Users\Fatima.Ghaderi\SynologyDrive\DEVELOPER\ClustersClimber\obj\Debug\net48\ClustersClimber.AssemblyInfo.cs
+C:\Users\Fatima.Ghaderi\SynologyDrive\DEVELOPER\ClustersClimber\obj\Debug\net48\ClustersClimber.csproj.CoreCompileInputs.cache
+C:\Users\Fatima.Ghaderi\SynologyDrive\DEVELOPER\ClustersClimber\bin\Debug\net48\ClustersClimber.rhp
+C:\Users\Fatima.Ghaderi\SynologyDrive\DEVELOPER\ClustersClimber\bin\Debug\net48\ClustersClimber.pdb
+C:\Users\Fatima.Ghaderi\SynologyDrive\DEVELOPER\ClustersClimber\obj\Debug\net48\ClustersClimber.rhp
+C:\Users\Fatima.Ghaderi\SynologyDrive\DEVELOPER\ClustersClimber\obj\Debug\net48\ClustersClimber.pdb
